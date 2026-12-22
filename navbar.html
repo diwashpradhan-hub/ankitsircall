@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio</title>
+
+    <style>
+        *{
+            border: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #0f172a;
+            color:white;
+
+        }
+        .navbar{
+            height:60px;
+            background-color: blanchedalmond;
+            display:flex;
+            justify-content:space-between;
+            align-items: center;
+            padding:0 8%;
+        }
+        .logo{
+            font-size: 25px;
+            font-weight: bold;
+            color:rgb(31, 18, 78)
+
+        }
+        .nav-links{
+            display: flex;
+            gap:36px;
+            
+        }
+        .nav-links a{
+            text-decoration: none;
+            color:rgb(20, 20, 75);
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .nav-links a:hover{
+            color: azure;
+            size: 30px;
+        }
+        .hero{
+            display: flex;
+            justify-content: space-between;
+        }
+        img{
+            height: 100px;
+            width: 100px;
+            margin-top: 10px;
+            border-radius: 100%;
+            transition: transform 0.6s ease;
+
+        }
+        img:hover {
+            /* height: 105px; */
+            transform: rotate(360deg);
+            transform: scale(1.5);
+
+            background-color: aqua;
+        }
+        h1 span{
+            background: linear-gradient(90deg,blue,red);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-decoration: underline;
+        }
+        .left p{
+             background: linear-gradient(90deg,blue,red);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-decoration:underline;
+        }
+
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                Portfolio
+            </div>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <!-- Left Content -->
+            <div class="left">
+
+                <h1>
+                    Hi, I'm
+                    <span>Rehana</span>
+                </h1>
+
+                <h2>Frontend Developer</h2>
+
+                <p>
+                    I build exceptional digital experiences
+                    that are fast, accessible, and visually
+                    appealing. Let's create something
+                    amazing together.
+                </p>
+
+                <!-- Buttons -->
+                <div class="buttons">
+
+                    <a href="#contact" class="btn hire">
+                        Hire Me
+                    </a>
+
+                    <a href="#projects" class="btn work">
+                        View Work
+                    </a>
+
+                </div>
+
+                <!-- Social Links -->
+                <div class="social-links">
+
+                    <a href="#" aria-label="GitHub">GH</a>
+                    <a href="#" aria-label="LinkedIn">in</a>
+                    <a href="#" aria-label="Twitter">X</a>
+                    <a href="#" aria-label="Dribbble">Dr</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Right Image -->
+            <div class="right">
+
+                <img src="D:\classhtml\WhatsApp Image 2025-07-23 at 21.29.53_9726720b.jpg"
+                     alt="My profile photo">
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
